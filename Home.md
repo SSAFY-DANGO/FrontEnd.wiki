@@ -9,7 +9,7 @@
 [컨벤션](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 프로젝트를 진행하면서 지키고자 노력했던 각종 컨벤션을 작성한 문서입니다. git 컨벤션부터 시작하여 네이밍 컨벤션까지 코드 컨벤션을 통해 균일한 품질의 코드를 작성하고자 하였습니다.
 
-[백엔드 개발 규칙](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
+[프론트엔드 개발 규칙](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 프로젝트의 가독성과 균일한 품질의 코드를 위하여, 프론트엔드 프로젝트 내부에서 Rule을 정하였습니다.
 
 [사용기술](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0)
