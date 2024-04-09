@@ -15,9 +15,6 @@
 # [사용기술](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0)
 사용한 기술에 대해 작성하였습니다.
 
-# [API명세](https://github.com/SSAFY-DANGO/BackEnd/wiki/API-%EB%AA%85%EC%84%B8)
-Front End에서 제공하는 API에 대한 명세를 담았습니다.
-
 # [기록](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EA%B8%B0%EB%A1%9D)
 팀내부에서 프로젝트를 진행하며 기록하여 공유했던 내용들입니다
 
