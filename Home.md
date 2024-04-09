@@ -18,8 +18,5 @@
 # [사용기술](https://github.com/SSAFY-DANGO/FrontEnd/wiki/%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0)
 사용한 기술에 대해 작성하였습니다.
 
-<-- # [기록](https://github.com/SSAFY-DANGO/FrontEnd/wiki/%EA%B8%B0%EB%A1%9D)
-팀내부에서 프로젝트를 진행하며 기록하여 공유했던 내용들입니다 -->
-
 # [회고](https://github.com/SSAFY-DANGO/FrontEnd/wiki/%ED%9A%8C%EA%B3%A0)
 Dango 개발을 마치면서 Front end 개발팀의 회고를 담았습니다.
